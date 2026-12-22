@@ -42,12 +42,10 @@ A video game developed by [Hinterland Games](https://hinterlandgames.com/).**
 - **[ModSettings](https://github.com/DigitalzombieTLD/ModSettings/) (Required)**
 - **[AlcoholMod](https://github.com/No3371/AlcoholMod) - Optional, but highly recommended.**  _(some features may not work as intended without it)_
 
-  ## **Installation**
-  - **Put all of the dependencies in your mods folder.**
-  - **Download both the `StalkerAidsAndSupplements.dll` and `StalkerAidsAndSupplements.modcomponent` paste them in your mods folder.**
-    - **Congratulations, you can now successfully launch the game, enjoy!**
-  
- [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Q5Q31UDW4J)
+## **Installation**
+- **Put all of the dependencies in your mods folder.**
+- **Download both the `StalkerAidsAndSupplements.dll` and `StalkerAidsAndSupplements.modcomponent` paste them in your mods folder.**
+  - **Congratulations, you can now successfully launch the game, enjoy!**
 
 ## **Contributions**
 ### Big thanks to the wonderful TLD Modding community that helped me make all this possible.
@@ -59,8 +57,9 @@ A video game developed by [Hinterland Games](https://hinterlandgames.com/).**
 - **Tanui** - For providing Polish translations.
 - [**WPNsmglr**](https://github.com/WPNsmglr) - For providing Traditional Chinese translations.
 - [**EtherSystem**](https://github.com/EtherSystem) and **Mako**  - For providing French translations.
-  
-  > Note: If you don't see your name in the contributors list and wish to be mentioned, please let me know via DM on Discord.
+> Note: If you don't see your name in the contributors list and wish to be mentioned, please let me know via DM on Discord.
+
+  [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Q5Q31UDW4J)
 ----
 > [!IMPORTANT]
 > **As of version 4.0.0 this mod has been partially developed with the assistance of LLMs.** _(AI tools)_
