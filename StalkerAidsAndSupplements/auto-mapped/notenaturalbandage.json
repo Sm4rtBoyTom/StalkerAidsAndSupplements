@@ -1,0 +1,38 @@
+{
+  "ModCollectibleComponent": {
+    "DisplayNameLocalizationId": "GAMEPLAY_NoteNaturalBandage",
+    "DescriptionLocalizatonId": "GAMEPLAY_NoteNaturalBandageDescription",
+    "InventoryActionLocalizationId": "",
+    "WeightKG": 0.0,
+    "DaysToDecay": 0,
+    "MaxHP": 100.0,
+    "InitialCondition": "Perfect",
+    "InventoryCategory": "Auto",
+    "PickUpAudio": "Play_SndInvPaper",
+    "PutBackAudio": "Play_SndInvPaper",
+    "StowAudio": "Play_InventoryStow",
+    "WornOutAudio": "",
+    "InspectOnPickup": true,
+    "InspectDistance": 0.19,
+    "InspectAngles": [
+      65.0,
+      210.0,
+      65.0
+    ],
+    "InspectOffset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "InspectScale": [
+      0.4,
+      0.4,
+      0.4
+    ],
+    "NormalModel": "",
+    "InspectModel": "",
+    "HudMessageLocalizationId": "",
+    "NarrativeTextLocalizationId": "GAMEPLAY_NoteNaturalBandage_Narrative",
+    "TextAlignment": "Automatic"
+  }
+}

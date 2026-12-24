@@ -1,0 +1,45 @@
+{
+  "ModGenericComponent": {
+    "DisplayNameLocalizationId": "GAMEPLAY_PlasticLighter",
+    "DescriptionLocalizatonId": "GAMEPLAY_PlasticLighterDescription",
+    "InventoryActionLocalizationId": "",
+    "WeightKG": 0.05,
+    "DaysToDecay": 0,
+    "MaxHP": 75.0,
+    "InitialCondition": "Random",
+    "InventoryCategory": "Firestarting",
+    "PickUpAudio": "Play_SndInvPlasticSmall",
+    "PutBackAudio": "Play_SndInvPlasticSmall",
+    "StowAudio": "Play_InventoryStow",
+    "WornOutAudio": "",
+    "InspectOnPickup": true,
+    "InspectDistance": 0.35,
+    "InspectAngles": [
+      35.0,
+      110.0,
+      0.0
+    ],
+    "InspectOffset": [
+      0.0,
+      -0.05,
+      0.0
+    ],
+    "InspectScale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "NormalModel": "",
+    "InspectModel": ""
+  },
+  "ModFireStarterBehaviour": {
+    "DestroyedOnUse": false,
+    "NumberOfUses": 15.0,
+    "OnUseSoundEvent": "Play_SndActionFireStrikerLight1",
+    "RequiresSunLight": false,
+    "RuinedAfterUse": false,
+    "SecondsToIgniteTinder": 3.0,
+    "SecondsToIgniteTorch": 4.0,
+    "SuccessModifier": -5.0
+  }
+}

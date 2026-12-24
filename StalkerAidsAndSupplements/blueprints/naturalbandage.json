@@ -1,0 +1,33 @@
+{
+  "Name": "NaturalBandage",
+  "RequiredGear": [
+    {
+      "Item": "GEAR_HeavyBandage",
+      "Count": 1,
+      "Units": "Count"
+    },
+    {
+      "Item": "GEAR_BurdockPrepared",
+      "Count": 1,
+      "Units": "Count"
+    }
+  ],
+  "RequiredPowder": [],
+  "RequiredLiquid": [
+    {
+      "Liquid": "LIQUID_CookingOil",
+      "VolumeInLitres": 0.05
+    }
+  ],
+  "RequiredTool": "",
+  "OptionalTools": [],
+  "RequiredCraftingLocation": "Anywhere",
+  "RequiresLitFire": false,
+  "RequiresLight": true,
+  "CraftedResult": "GEAR_NaturalBandage",
+  "CraftedResultCount": 1,
+  "DurationMinutes": 15,
+  "CraftingAudio": "Play_CraftingCloth",
+  "AppliedSkill": "None",
+  "ImprovedSkill": "None"
+}

@@ -1,0 +1,368 @@
+loottable=LootTableVehicleGloveBox
+item=CigarettePackOld w=1
+item=CigarettePackMarlboro w=1
+item=GEAR_LighterPlastic w=3
+
+loottable=LootTableVehicleTrunk
+item=FirstAidKitPainKiller w=1
+
+loottable=LootTableCashRegister
+item=CigarettePackOld w=1
+item=CigarettePackMarlboro w=1
+item=GEAR_LighterPlastic w=3
+
+loottable=LootTableFirstAidKit
+item=SleepingPills w=1
+item=BottleCaffeine w=1
+item=PainkillerIbuprofen w=1
+item=BottleVitaminC w=1
+
+loottable=LootCargoMedicalRare
+item=BottleCaffeine w=1
+item=PainkillerIbuprofen w=1
+item=BottleVitaminC w=1
+item=SleepingPills w=1
+item=Anabiotics w=1
+item=PainKillerMorphineVial w=1
+
+loottable=LootCargoMedical
+item=BottleCaffeine w=1
+item=PainkillerIbuprofen w=1
+item=BottleVitaminC w=1
+item=SleepingPills w=1
+item=Anabiotics w=1
+item=PainKillerMorphineVial w=1
+
+loottable=LootTableBackPack
+item=CigarettePackOld w=1
+item=CigarettePackMarlboro w=1
+item=GEAR_LighterPlastic w=2
+
+loottable=LootTableHumanCorpse
+item=GEAR_LighterPlastic w=2
+item=CigarettePackOld w=1
+item=CigarettePackMarlboro w=1
+
+# End of LootTable Spawns
+#_______________________________________________________________________________________________
+
+
+scene=AirfieldRegion
+
+item=GEAR_CigarettePackOld p=327.6311,210.3023,1011.8860 r=0.0000,229.0424,0.0000 c=100
+item=GEAR_BottleVitaminC p=1038.7786,255.6578,414.9943 r=12.7271,52.7827,351.6246 c=100
+
+scene=HubRegion
+
+item=GEAR_CigarettePackMarlboro p=132.2467,252.0968,400.4763 r=-0.0000,80.2027,-0.0000 c=100
+
+scene=MiningRegion
+
+item=GEAR_FirstAidKitPainkiller p=-599.6357,331.2002,87.1090 r=353.7377,160.7775,16.5985 c=100
+
+scene=PumpHouse
+
+item=GEAR_CigarettePackOld p=-0.2346,1.0858,-3.1002 r=0.0000,308.4437,0.0000 c=100
+
+scene=MineConcentratorBuilding
+
+item=GEAR_BottleCaffeine p=137.5534,35.9305,12.7089 r=0.0000,244.9724,0.0000 c=100
+item=GEAR_CigarettePackOld p=132.8001,-68.9404,11.4276 r=356.0411,52.1772,8.5795 c=100
+
+scene=MiningRegionMine
+
+item=GEAR_PainkillerMorphineVial p=-249.6045,16.3074,379.4779 r=1.9965,72.7053,3.3551 c=100
+item=GEAR_CigarettePackOld p=102.4124,22.1439,10.7462 r=-0.0000,33.6433,-0.0000 c=100
+
+scene=AFHangar
+
+item=GEAR_Anabiotics p=2.3256,-7.9852,11.2989 r=-0.0000,127.2057,-0.0000 c=100
+item=GEAR_FirstAidKitPainkiller p=-1411.1932,240.0662,622.0383 r=354.3340,280.6192,9.5837 c=100 
+
+scene=HubCave
+
+item=GEAR_BottleCaffeine p=40.9096,-7.3372,99.7178 r=356.3722,44.9764,352.3395 c=100
+
+scene=RadarBuilding
+
+item=GEAR_PainkillerIbuprofen p=-0.9586,1.3937,3.4881 r=-0.0000,37.5409,-0.0000 c=100
+
+scene=MountainPassBuriedCabin
+
+item=GEAR_CigarettePackOld p=-1.4790,1.2189,-5.9539 r=-0.0000,60.0180,-0.0000 c=100
+
+scene=LongRailTransitionZone
+
+item=GEAR_CigarettePackMarlboro p=-49.4587,1.1902,-299.9646 r=2.0180,37.1943,359.0547 c=100
+
+scene=HuntingLodgeA
+
+item=GEAR_PainkillerIbuprofen p=-6.8826,-2.8974,-5.0579 r=0.0000,236.9791,0.0000 c=100
+
+scene=MarshRegion
+
+item=GEAR_CigarettePackMarlboro p=1067.9716,-124.3184,390.6095 r=359.2844,315.7656,359.8817 c=100
+item=GEAR_CigarettePackOld p=-36.7433,-98.4874,125.8334 r=2.0716,151.4377,356.6989 c=100
+
+scene=PrepperCacheE
+
+item=GEAR_PainkillerMorphineVial p=-1.4854,0.5297,-6.7110 r=1.1704,143.9761,1.6099 c=100
+
+scene=MountainTownRegion
+
+item=GEAR_CigarettePackOld p=1276.1053,245.1897,1001.2989 r=357.7534,288.0704,2.0046 c=100
+item=GEAR_FirstAidKitPainkiller p=742.4205,6.5467,1136.2379 r=345.0666,338.2430,338.8296 c=100
+item=GEAR_Anabiotics p=1998.3331,379.9687,1428.5088 r=-0.0000,102.9157,-0.0000 c=100
+
+scene=FarmHouseB
+
+item=GEAR_CigarettePackOld p=1.5258,1.1667,0.7302 r=-0.0000,31.5047,-0.0000 c=100
+
+scene=ChurchB
+
+item=GEAR_SleepingPills p=-5.0924,1.9958,-3.8313 r=-0.0000,49.0382,-0.0000 c=100
+
+scene=MiltonTrailerB
+
+item=GEAR_PainkillerIbuprofen p=-7.1650,1.0123,-0.2036 r=0.0000,353.6539,0.0000 c=100
+
+scene=PrepperCacheB
+
+item=GEAR_BottleCaffeine p=-8.0121,0.9519,-1.3476 r=358.0868,254.0021,0.5487 c=100
+
+scene=ConvenienceStoreA
+
+item=GEAR_CigarettePackMarlboro p=0.4202,1.0571,8.0201 r=-0.0000,141.2698,-0.0000 c=100
+
+scene=MiltonHouseF2
+
+item=GEAR_BottleVitaminC p=-2.4913,1.4793,3.7227 r=-0.0000,147.7037,-0.0000 c=100
+
+scene=GreyMothersHouseA
+
+item=GEAR_SleepingPills p=7.7384,0.4619,5.5222 r=0.0000,258.0842,0.0000 c=100
+item=GEAR_PainkillerIbuprofen p=1.4139,4.8999,-4.2872 r=-0.0000,145.9612,-0.0000 c=100
+
+scene=BunkerC
+
+item=GEAR_PainkillerIbuprofen p=-1.6180,1.8111,7.9897 r=0.0000,354.8406,0.0000 c=100
+
+scene=RiverValleyRegion
+
+item=GEAR_SleepingPills p=1180.2300,196.7119,775.3942 r=356.6345,177.2469,356.9384 c=100
+item=GEAR_PainkillerIbuprofen p=405.1772,260.9386,435.1565 r=353.7880,292.5580,356.4291 c=100
+
+scene=IceCaveA
+
+item=GEAR_BottleCaffeine p=-11.4536,-11.2173,64.1236 r=348.5641,89.6018,20.6331 c=100
+
+scene=SafeHouseA
+
+item=GEAR_CigarettePackOld p=-1.5053,0.7645,2.1923 r=-0.0000,17.3345,-0.0000 c=100
+
+scene=CampOffice
+
+item=GEAR_CigarettePackMarlboro p=5.5791,4.8072,-0.6976 r=-0.0000,36.6504,-0.0000 c=100
+
+scene=LakeCabinE
+
+item=GEAR_PainkillerIbuprofen p=-0.8777,0.1131,3.1617 r=-0.0000,20.3700,-0.0000 c=100
+
+scene=TrailerD
+
+item=GEAR_CigarettePackMarlboro p=0.1835,0.6621,1.2076 r=0.0000,336.6548,0.0000 c=100
+
+scene=DamTransitionZone
+
+item=GEAR_PainkillerIbuprofen p=-45.2519,-7.4232,2.7804 r=-0.0000,160.6721,-0.0000 c=100
+
+scene=CanneryRegion
+
+item=GEAR_PainkillerMorphineVial p=-10.4157,167.9881,341.0156 r=12.4152,226.0112,354.4360 c=100
+item=GEAR_CigarettePackOld p=-571.9344,85.9684,710.4041 r=0.6857,331.4765,0.2364 c=100
+item=GEAR_CigarettePackOld p=-70.9796,138.4483,24.1378 r=358.5449,298.8393,359.8794 c=100
+
+scene=RadioControlHutB
+
+item=GEAR_BottleVitaminC p=2.5611,1.4516,3.7160 r=-0.0000,171.8263,-0.0000 c=100
+
+scene=MaintenanceShedB
+
+item=GEAR_BottleCaffeine p=0.7128,0.2155,-9.3427 r=359.1682,293.2196,359.6494 c=100
+
+scene=BunkerA
+
+item=GEAR_PainkillerIbuprofen p=-4.4375,1.6371,12.5605 r=0.0000,187.0593,0.0000 c=100
+
+scene=CoastalRegion
+
+item=GEAR_CigarettePackMarlboro p=718.4052,25.5232,710.9639 r=355.0560,280.1193,6.0636 c=100
+item=GEAR_SleepingPills p=358.1539,203.8175,1154.8890 r=7.8568,349.0053,2.1449 c=100
+
+scene=FishingCabinC
+
+item=GEAR_CigarettePackOld p=2.2033,0.0350,-3.4058 r=-0.0000,110.5515,-0.0000 c=100
+
+scene=CoastalHouseA
+
+item=GEAR_SleepingPills p=5.5613,0.1678,-0.3169 r=0.0000,260.8755,0.0000 c=100
+
+scene=QuonsetGasStation
+
+item=GEAR_CigarettePackMarlboro p=4.2645,1.7108,8.2347 r=0.0000,187.2399,0.0000 c=100
+
+scene=HighwayTransitionZone
+
+item=GEAR_CigarettePackMarlboro p=388.3355,68.1586,475.4340 r=0.0000,294.6237,0.0000 c=100
+
+scene=HighwayMineTransitionZone
+
+item=GEAR_CigarettePackOld p=-66.2703,-4.5315,-23.7673 r=-0.0000,17.4800,-0.0000 c=100
+
+scene=WhalingStationRegion
+
+item=GEAR_FirstAidKitPainkiller p=787.4567,16.3231,1102.1234 r=352.0510,289.5251,9.3885 c=100
+
+scene=LighthouseA
+
+item=GEAR_SleepingPills p=2.7705,5.4898,0.3699 r=0.0000,224.0874,0.0000 c=100
+
+scene=WhalingShipA
+
+item=GEAR_CigarettePackMarlboro p=-3.1801,5.2753,-7.0692 r=12.1613,299.4490,6.9885 c=100
+
+scene=TrailerSShape
+
+item=GEAR_BottleVitaminC p=-11.7767,1.6213,7.5411 r=-0.0000,175.9714,-0.0000 c=100
+item=GEAR_CigarettePackOld p=12.7986,1.0106,-9.0261 r=-0.0000,60.0081,-0.0000 c=100
+
+scene=WhalingWarehouseA
+
+item=GEAR_PainkillerMorphineVial p=1.4991,0.0220,-19.7285 r=0.0000,336.6145,0.0000 c=100
+
+scene=RuralStoreA
+
+item=GEAR_BottleCaffeine p=-0.1285,0.9827,-7.7714 r=0.0000,197.7418,0.0000 c=100
+
+scene=CommunityHallA
+
+item=GEAR_Anabiotics p=-8.7730,2.4778,3.3907 r=-0.0000,146.1938,-0.0000 c=100
+
+scene=RuralRegion
+
+item=GEAR_PainkillerMorphineVial p=588.3207,157.4345,1789.5050 r=4.7226,344.0849,31.8019 c=100
+
+scene=BarnHouseA
+
+item=GEAR_BottleCaffeine p=-6.7070,0.3242,15.4882 r=-0.0000,6.9891,-0.0000 c=100
+item=GEAR_SleepingPills p=1.3841,6.3218,5.7078 r=-0.0000,90.1477,-0.0000 c=100
+
+scene=FarmHouseA
+
+item=GEAR_SleepingPills p=1.4411,1.8656,3.1480 r=0.1145,114.8557,-0.0000 c=100
+
+scene=PrepperCacheA
+
+item=GEAR_Anabiotics p=-3.3519,0.5287,-1.4750 r=358.5693,225.9644,1.3838 c=100
+
+scene=AshCanyonRegion
+
+item=GEAR_CigarettePackOld p=616.2059,56.7946,-494.5393 r=0.0000,286.4147,0.0000 c=100
+item=GEAR_Anabiotics p=-408.3365,368.2021,530.7919 r=359.7437,134.4871,3.8834 c=100
+
+scene=AshWoodCabinA
+
+item=GEAR_PainkillerIbuprofen p=0.8152,1.3327,3.4721 r=-0.0000,34.4167,-0.0000 c=100
+
+scene=AshCaveA
+
+item=GEAR_PainkillerIbuprofen p=15.5098,-5.8339,60.4161 r=5.4548,192.9531,0.8015 c=100
+
+scene=BlackrockRegion
+
+item=GEAR_CigarettePackMarlboro p=896.6321,232.7713,-95.6818 r=354.0306,117.7706,3.2369 c=100
+item=GEAR_CigarettePackMarlboro p=-701.2628,119.7066,-143.0161 r=9.5703,18.2994,15.0240 c=100
+
+scene=PrepperCacheDEmpty
+
+item=GEAR_FirstAidKitPainkiller p=1.5053,0.0301,-2.6554 r=0.0000,182.2581,0.0000 c=100
+
+scene=BlackRockTrailerB
+
+item=GEAR_BottleVitaminC p=-6.2538,1.0102,1.9191 r=0.0000,320.7034,0.0000 c=100
+
+scene=BlackrockPrisonSurvivalZone
+
+item=GEAR_PainkillerMorphineVial p=-153.5370,230.0739,78.1731 r=-0.0000,10.4326,-0.0000 c=100
+
+scene=BlackrockInteriorASurvival
+
+item=GEAR_Anabiotics p=0.3726,4.1445,-12.9030 r=0.0000,225.0654,0.0000 c=100
+item=GEAR_CigarettePackMarlboro p=32.0547,0.9676,5.0697 r=359.7485,120.0376,359.8644 c=100
+
+scene=BlackrockTransitionZone
+
+item=GEAR_SleepingPills p=757.8702,244.5425,-161.3831 r=0.0000,212.2677,0.0000 c=100
+
+scene=CanyonRoadCave
+
+item=GEAR_PainkillerIbuprofen p=392.9762,72.3398,435.3517 r=357.8530,357.0359,4.9869 c=100
+
+scene=ModPrecariousCauseway
+
+item=GEAR_BottleVitaminC p=953.4771,220.9510,2453.8779 r=-0.0000,114.5346,-0.0000 c=100
+item=GEAR_BottleCaffeine p=983.6895,268.9483,2968.4885 r=0.0000,341.6087,0.0000 c=100
+
+scene=ModPrecariousCavern
+
+item=GEAR_SleepingPills p=-48.9506,-3.8927,-63.0294 r=1.3192,68.8032,6.1233 c=100
+
+scene=ModShatteredMarsh
+
+item=GEAR_PainkillerMorphineVial p=728.2630,440.7122,4725.7764 r=359.3564,216.1512,358.8622 c=100
+
+scene=LighthouseBIronRoad
+
+item=GEAR_CigarettePackOld p=1.0803,-17.3120,84.3637 r=0.0000,213.7263,0.0000 c=100
+item=GEAR_BottleCaffeine p=1.6120,6.3437,-3.1864 r=5.9210,137.2595,1.8071 c=100
+
+scene=WoodCabinAIronRoad
+
+item=GEAR_SleepingPills p=1.3458,0.7897,-3.6052 r=75.0011,87.0915,-0.0001 c=100
+item=GEAR_CigarettePackOld p=-114.9675,31.3582,-56.3047 r=-0.0000,75.2042,-0.0000 c=100
+
+scene=CoastalHouseH1IronRoad
+
+item=GEAR_PainkillerIbuprofen p=2.0282,0.8059,-3.3306 r=90.0000,198.9608,0.0000 c=100
+
+scene=IslandATrackSection6
+
+item=GEAR_PainkillerMorphineVial p=455.5463,115.7761,303.1792 r=-0.0000,100.8268,-0.0000 c=100
+
+scene=IslandATrackSection4
+
+item=GEAR_BottleVitaminC p=2139.1414,114.2409,425.3596 r=41.7595,123.7120,10.8708 c=100
+item=GEAR_CigarettePackOld p=243.8745,125.5789,664.1588 r=2.1845,342.1112,335.2582 c=100
+item=GEAR_SleepingPills p=-960.7534,107.7874,446.6675 r=-0.0000,38.8813,-0.0000 c=100
+
+scene=IslandATrackSection3
+
+item=GEAR_PainkillerIbuprofen p=602.7336,122.7846,683.7460 r=356.1330,73.8078,1.8576 c=100
+
+scene=IslandATrackSection2
+
+item=GEAR_Anabiotics p=-146.2718,159.6497,828.2778 r=9.4091,99.0978,283.0439 c=100
+item=GEAR_FirstAidKitPainkiller p=-1449.3456,184.3099,658.3152 r=2.5215,73.0484,351.7701 c=100
+item=GEAR_BottleCaffeine p=-1288.5419,127.6958,666.7616 r=13.3882,347.7492,315.7192 c=100
+
+scene=IslandATrackSection1
+
+item=GEAR_CigarettePackOld p=-1441.9309,121.0846,528.7923 r=-0.0000,161.0135,-0.0000 c=100
+
+scene=IslandATrackSection1
+
+item=GEAR_CigarettePackMarlboro p=1772.9207,134.3246,535.1934 r=6.5337,276.1794,358.2490 c=100
+item=GEAR_PainkillerMorphineVial p=1773.2683,134.3160,535.4372 r=-0.0000,169.3396,-0.0000 c=100
+item=GEAR_BottleVitaminC p=1773.5173,134.3359,535.3121 r=82.3423,85.3354,297.1298 c=100
+item=GEAR_PainkillerIbuprofen p=1772.9482,134.3158,535.3013 r=43.8248,325.0814,352.5637 c=100
+
